@@ -1,0 +1,13 @@
+.root {
+    margin-top: 12px;
+}
+
+.name {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.country {
+    color: var(--muted);
+    font-weight: 500;
+}

@@ -1,0 +1,16 @@
+.root {
+    text-align: center;
+    margin: 12px 0 20px;
+}
+
+.title {
+    margin: 0;
+    font-size: 24px;
+}
+
+.subtitle {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 10px;
+    text-align: center;
+}
